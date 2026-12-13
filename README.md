@@ -12,16 +12,6 @@
 
 ---
 
-
-
-```yaml
-name:      Abdannasser Mbarki
-alias:     0xgentleman
-contact:   abdannassermbarki@gmail.com
-```
-
----
-
 ### 🎓 Certifications
 
 <p>
