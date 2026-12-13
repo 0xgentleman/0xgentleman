@@ -12,15 +12,11 @@
 
 ---
 
-### 🧑‍💻 About Me
 
-Final-year engineering student (GCR) at **ENIG**, Tunisia, with hands-on experience in networks, telecommunications, cybersecurity and machine learning. I design and secure network labs, research IoT security, and build ML-powered applications.
 
 ```yaml
 name:      Abdannasser Mbarki
 alias:     0xgentleman
-role:      Telecommunications & Network Engineering Student (ENIG)
-location:  Tunis / Sfax, Tunisia
 contact:   abdannassermbarki@gmail.com
 ```
 
