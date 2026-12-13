@@ -1,16 +1,5 @@
 <div align="center">
 
-<!-- Animated typing banner -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=2800&pause=1800&color=00D9FF&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I'm+Abdannasser+Mbarki;Telecommunications+%26+Network+Engineering+Student;Networks+%C2%B7+Cybersecurity+%C2%B7+Machine+Learning" alt="Typing SVG" />
-
-<br/>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=0xgentleman&label=Profile+Views&color=00d9ff&style=flat-square" alt="Profile views" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/0xgentleman?label=Followers&style=flat-square&color=00d9ff" alt="Followers" />
-</p>
-
 <p>
   <a href="https://abdannassermbarki.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=netlify&logoColor=black" /></a>
   &nbsp;
@@ -22,6 +11,10 @@
 </div>
 
 ---
+
+### 🧑‍💻 About Me
+
+Final-year engineering student (GCR) at **ENIG**, Tunisia, with hands-on experience in networks, telecommunications, cybersecurity and machine learning. I design and secure network labs, research IoT security, and build ML-powered applications.
 
 ```yaml
 name:      Abdannasser Mbarki
@@ -63,14 +56,6 @@ contact:   abdannassermbarki@gmail.com
 
 **Security & Systems**
 <p>
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2086C9?style=flat-square&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ghidra-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/GDB-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/KVM%20%C2%B7%20QEMU%20%C2%B7%20LibVMI-555555?style=flat-square" />
-</p>
-<p>
   <img src="https://skillicons.dev/icons?i=linux,docker,git,bash&theme=dark" />
 </p>
 
@@ -96,17 +81,6 @@ contact:   abdannassermbarki@gmail.com
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" />
   &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="48" height="48" alt="Jupyter" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/LightGBM-02B875?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLMs%20%C2%B7%20RAG%20%C2%B7%20Agentic%20AI-555555?style=flat-square" />
-</p>
-
----
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=0xgentleman&theme=radical&no-frame=true&no-bg=true&margin-w=10&margin-h=10" alt="Trophies" />
 </p>
 
 ---
@@ -117,18 +91,6 @@ contact:   abdannassermbarki@gmail.com
   <img src="https://github-readme-stats.vercel.app/api?username=0xgentleman&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9" height="170" alt="Stats" />
   &nbsp;
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xgentleman&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9" height="170" alt="Top Langs" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xgentleman&theme=radical&hide_border=true&background=0d1117&ring=00d9ff&fire=ff6e6e&currStreakLabel=00d9ff" alt="Streak Stats" />
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xgentleman&theme=react-dark&hide_border=true&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff" alt="Contribution Graph" />
 </p>
 
 ---
