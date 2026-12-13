@@ -32,14 +32,6 @@ name:      Abdannasser Mbarki
 alias:     0xgentleman
 role:      Telecommunications & Network Engineering Student (ENIG)
 location:  Tunis / Sfax, Tunisia
-focus:
-  - Networking & Telecom (3G to 6G, Wi-Fi, LoRaWAN)
-  - Cybersecurity (network security, virtualization security)
-  - Machine Learning (forecasting, LLM applications)
-interests:
-  - 5G/6G
-  - Reverse Engineering
-  - Competitive Chess
 contact:   abdannassermbarki@gmail.com
 ```
 
@@ -54,20 +46,6 @@ contact:   abdannassermbarki@gmail.com
   &nbsp;
   <img src="https://img.shields.io/badge/Huawei-Datacom-CF0A2C?style=for-the-badge&logo=huawei&logoColor=white" />
 </p>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Focus | Stack |
-|---|---|---|
-| **Multi-Site Enterprise Network** | Three-site design: VLANs, inter-VLAN routing, OSPF, HSRP, NAT, ACLs, site-to-site IPsec VPN | GNS3/EVE-NG, Cisco IOS |
-| **Network Monitoring & IDS Lab** | SNMP/syslog monitoring and Suricata IDS to detect scans and attacks | Zabbix, Suricata, Wireshark, Linux |
-| **LoRaWAN Security Research** | Join-Request forgery and session-key derivation in a controlled environment | Python, ChirpStack, Docker, Kali Linux |
-| **KVM-Based Introspection** (Progress Box) | Network, I/O, syscall and process introspection for Android Automotive OS | KVM, QEMU, LibVMI |
-| **ESCANOR – PV Forecast** (STEG) | National rooftop solar forecasting, intraday to D+3, with uncertainty estimation | Python, LightGBM, Optuna |
-| **Canserv – AI Healthcare App** | 🥉 3rd place nationally, CSTAM IEEE; agentic RAG and computer vision | React Native, Gemini, Firebase |
-| **Intelligent Timetable Generator** | Constraint-based scheduling with genetic algorithms | Node.js, React, MongoDB |
 
 ---
 
